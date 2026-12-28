@@ -1,0 +1,73 @@
+{
+ "about": "EUR without VAT, as [low, typical, high]. basis: page = read on the seller's page, search = seen in search results only, estimate = no source. Collected 23-24 December 2026 for a workshop in Poland. No quotation has been received yet.",
+ "pln_per_eur": 4.4316,
+ "prices": {
+  "titanium_sheet_kg": {"range": [85, 200, 520], "basis": "search", "note": "Ti-6Al-4V, 2-3 mm, small pieces"},
+  "titanium_min_kg": {"range": [0.5, 0.8, 1.3], "basis": "estimate", "note": "smallest piece of sheet a supplier sells"},
+  "waterjet_hour": {"range": [100, 160, 226], "basis": "page", "note": "the high end is a published rate of 1000 PLN/h", "url": "https://waterjetpower.pl/ciecie-woda/cennik/"},
+  "waterjet_order": {"range": [34, 60, 90], "basis": "page", "note": "minimum order and file preparation", "url": "https://3dwaterjet.pl/cennik/"},
+  "laser_metre": {"range": [2.0, 2.5, 4.0], "basis": "search", "note": "stainless steel 2 mm, survey of Warsaw prices", "url": "https://kb.pl/cenniki/ciecie-laserowe-stal-nierdzewna/"},
+  "laser_order": {"range": [18, 35, 60], "basis": "estimate", "note": "smallest order"},
+  "stainless_kg": {"range": [4, 6, 10], "basis": "estimate", "note": "1.4301 sheet with the offcut"},
+  "cloth_210_m2": {"range": [24, 27.5, 35], "basis": "page", "note": "dry 2/2 twill, 210 g/m2", "url": "https://www.easycomposites.eu/200g-22-twill-3k-carbon-fibre-cloth"},
+  "cloth_420_m2": {"range": [21.5, 35, 50], "basis": "search", "note": "dry twill, 420 g/m2", "url": "https://compositesplaza.com/?p=56229"},
+  "epoxy_kg": {"range": [18, 28, 45], "basis": "estimate", "note": "laminating epoxy with hardener"},
+  "vacuum_consumables": {"range": [12, 25, 45], "basis": "estimate", "note": "bag, peel ply, breather, release agent, per brace"},
+  "mould_filament_kg": {"range": [22, 32, 60], "basis": "estimate", "note": "heat-resistant filament, used before the switch to PETG"},
+  "petg_kg": {"range": [11, 16, 30], "basis": "search", "note": "PETG for moulds and covers"},
+  "printer_hour": {"range": [0.3, 0.7, 1.5], "basis": "estimate", "note": "wear and electricity of an own printer"},
+  "mould_fill": {"range": [0.42, 0.47, 0.6], "basis": "calculated", "note": "plastic in a mould with 1.6 mm walls and 20 % infill, share of solid"},
+  "lining_sheet": {"range": [21, 35, 55], "basis": "page", "note": "orthopaedic foam, 5 mm, about 1.05 x 1.05 m; scaled from the price of 3 mm", "url": "https://www.fisaude.eu/peliform-pelite-3-mm-1050x1050-p-8166.html"},
+  "lining_tape": {"range": [2, 4, 8], "basis": "estimate", "note": "thin double-sided tape, per brace"},
+  "straps_pads": {"range": [15, 28, 50], "basis": "estimate", "note": "straps are not designed yet"},
+  "bolts_tubes": {"range": [6, 10, 18], "basis": "estimate", "note": "bolts, rod, tube and washers, per brace"},
+  "peek_sheet": {"range": [40, 90, 250], "basis": "estimate", "note": "PEEK sheet 0.25 mm, used before the switch to film"},
+  "film_sheet": {"range": [5, 9, 18], "basis": "estimate", "note": "UHMW-PE or PTFE film 0.25 mm, A4"},
+  "drill_jig": {"range": [20, 45, 90], "basis": "estimate", "note": "steel jig, once per design"},
+  "own_hour": {"range": [20, 35, 60], "basis": "estimate", "note": "value of an own working hour with taxes"}
+ },
+ "hours_per_brace": {
+  "note": "own work for one brace in a batch of 1, 10 or 50; estimates, no brace has been built yet",
+  "scan and fitting the model": {"1": [3, 5, 8], "10": [1.5, 2.5, 4], "50": [1, 1.5, 3]},
+  "mould: printing, finishing": {"1": [3, 4, 7], "10": [1.5, 2.5, 4], "50": [1, 1.5, 3]},
+  "bending the frames": {"1": [3, 5, 10], "10": [1.5, 2.5, 4], "50": [1, 1.5, 2.5]},
+  "carbon lay-up and vacuum": {"1": [3.5, 5.6, 8.4], "10": [2.1, 3.15, 4.9], "50": [1.75, 2.45, 3.5]},
+  "demoulding, trimming, edges": {"1": [3, 4, 7], "10": [2, 2.5, 4], "50": [1.5, 2, 3]},
+  "metal: drilling, threads, riveting": {"1": [2, 4, 7], "10": [1.2, 2, 3.5], "50": [0.8, 1.4, 2.2]},
+  "lining: cutting, gluing": {"1": [0.6, 1, 2], "10": [0.3, 0.5, 1], "50": [0.2, 0.35, 0.7]},
+  "assembly, checks, fitting": {"1": [3, 4, 6], "10": [1.5, 2.5, 3.5], "50": [1, 1.75, 2.5]}
+ },
+ "scrap_share": {"1": [0.1, 0.25, 0.4], "10": [0.05, 0.12, 0.2], "50": [0.03, 0.07, 0.12]},
+ "tools": {
+  "note": "bought once; estimates except the pump",
+  "3D printer, bed from 220 mm": [350, 500, 840],
+  "vacuum pump": [120, 323, 350],
+  "vacuum hose, resin trap, gauge": [40, 70, 120],
+  "first stock of film, sealant tape, rollers, scales": [60, 100, 160],
+  "rotary tool, diamond discs, files": [60, 100, 180],
+  "respirator, gloves, goggles, extraction": [60, 120, 250],
+  "vice, bending bars, taps, torque wrench": [80, 150, 250],
+  "warm box at 50-60 C": [40, 80, 150],
+  "drill press, reamer, countersink, press": [220, 290, 400],
+  "pump_url": "https://www.easycomposites.eu/vacuum-pumps"
+ },
+ "workshop_month": {
+  "note": "two people; full social security contributions, new businesses pay less at first",
+  "social security for two": 1127,
+  "workshop rent": 406,
+  "advertising": 282,
+  "accounting, insurance": 181,
+  "website": 34,
+  "social_security_url": "https://www.infakt.pl/blog/zus-2027/"
+ },
+ "sale": {
+  "cost_share": 0.1,
+  "cost_note": "card fees, delivery, warranty",
+  "net_prices": [730, 860, 990],
+  "price_note": "custom titanium and carbon braces are sold for 900-990 per leg; the pages do not say whether VAT is included, so the net price lies between 900 / 1.23 and 990",
+  "market": [
+   {"brace": "Yami Custom, titanium and carbon, by a 3D scan", "price": "1800 for a pair", "url": "https://yami-brace.com/sports/motocross_enduro/"},
+   {"brace": "Brace2Race Enduro Extreme, custom", "price": "990 each, 1980 for a pair", "url": "https://brace2race.com/mx/enduro-extreme.html"}
+  ]
+ }
+}

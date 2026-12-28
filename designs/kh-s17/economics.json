@@ -1,0 +1,180 @@
+{
+ "about": "EUR without VAT; [median, 10 %, 90 %]; an estimate, no quotations and no market test yet",
+ "tools_once": [
+  1813,
+  1643,
+  2005
+ ],
+ "tools": {
+  "3D printer, bed from 220 mm": 550,
+  "vacuum pump": 270,
+  "vacuum hose, resin trap, gauge": 75,
+  "first stock of film, sealant tape, rollers, scales": 105,
+  "rotary tool, diamond discs, files": 110,
+  "respirator, gloves, goggles, extraction": 140,
+  "vice, bending bars, taps, torque wrench": 155,
+  "warm box at 50-60 C": 90,
+  "drill press, reamer, countersink, press": 300
+ },
+ "per_brace": {
+  "1": {
+   "cash": [
+    729,
+    596,
+    922
+   ],
+   "items": {
+    "cutting": 164,
+    "titanium sheet": 219,
+    "carbon, resin, film": 51,
+    "straps, pads": 30,
+    "printed mould": 25,
+    "bolts, tubes, covers": 49,
+    "foam lining": 41,
+    "scrap": 146
+   },
+   "hours": 36.3,
+   "cash_and_own_hours": [
+    2451,
+    1950,
+    3087
+   ],
+   "cost_reduction": {
+    "before": 965,
+    "titanium nested on the sheet": 965,
+    "PETG mould with thin walls": 903,
+    "420 g/m2 cloth instead of 210": 889,
+    "washers from film instead of PEEK": 739,
+    "steel cup instead of titanium": 729,
+    "printed cover instead of carbon": 729
+   }
+  },
+  "10": {
+   "cash": [
+    312,
+    271,
+    362
+   ],
+   "items": {
+    "cutting": 76,
+    "titanium sheet": 69,
+    "carbon, resin, film": 51,
+    "straps, pads": 30,
+    "printed mould": 25,
+    "bolts, tubes, covers": 14,
+    "foam lining": 9,
+    "scrap": 34
+   },
+   "hours": 19.5,
+   "cash_and_own_hours": [
+    1144,
+    911,
+    1425
+   ],
+   "cost_reduction": {
+    "before": 436,
+    "titanium nested on the sheet": 407,
+    "PETG mould with thin walls": 348,
+    "420 g/m2 cloth instead of 210": 336,
+    "washers from film instead of PEEK": 323,
+    "steel cup instead of titanium": 312,
+    "printed cover instead of carbon": 312
+   }
+  },
+  "50": {
+   "cash": [
+    285,
+    248,
+    330
+   ],
+   "items": {
+    "cutting": 68,
+    "titanium sheet": 67,
+    "carbon, resin, film": 51,
+    "straps, pads": 30,
+    "printed mould": 25,
+    "bolts, tubes, covers": 12,
+    "foam lining": 9,
+    "scrap": 19
+   },
+   "hours": 13.7,
+   "cash_and_own_hours": [
+    843,
+    686,
+    1032
+   ],
+   "cost_reduction": {
+    "before": 398,
+    "titanium nested on the sheet": 366,
+    "PETG mould with thin walls": 311,
+    "420 g/m2 cloth instead of 210": 299,
+    "washers from film instead of PEEK": 296,
+    "steel cup instead of titanium": 285,
+    "printed cover instead of carbon": 285
+   }
+  }
+ },
+ "workshop": {
+  "fixed_costs": 2030,
+  "hours_per_brace": 19.5,
+  "by_price": {
+   "730": {
+    "left_per_brace": 345,
+    "break_even_orders": 6,
+    "month": {
+     "0": -2030,
+     "1": -1685,
+     "2": -1340,
+     "3": -995,
+     "4": -650,
+     "5": -305,
+     "6": 40,
+     "7": 385,
+     "8": 730,
+     "9": 1075,
+     "10": 1420,
+     "11": 1765,
+     "12": 2110
+    }
+   },
+   "860": {
+    "left_per_brace": 462,
+    "break_even_orders": 5,
+    "month": {
+     "0": -2030,
+     "1": -1568,
+     "2": -1106,
+     "3": -644,
+     "4": -182,
+     "5": 280,
+     "6": 742,
+     "7": 1204,
+     "8": 1666,
+     "9": 2128,
+     "10": 2590,
+     "11": 3052,
+     "12": 3514
+    }
+   },
+   "990": {
+    "left_per_brace": 579,
+    "break_even_orders": 4,
+    "month": {
+     "0": -2030,
+     "1": -1451,
+     "2": -872,
+     "3": -293,
+     "4": 286,
+     "5": 865,
+     "6": 1444,
+     "7": 2023,
+     "8": 2602,
+     "9": 3181,
+     "10": 3760,
+     "11": 4339,
+     "12": 4918
+    }
+   }
+  }
+ }
+}

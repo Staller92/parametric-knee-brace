@@ -50,6 +50,7 @@ class Design:
         # z of the ear-side plane every hinge layer is measured from, and the outward direction
         self.hinge_plane = {'m': round(mid - half, 3), 'p': round(mid + half, 3)}
 
+        self.report_file = self.source / 'report.json'         # kept in git to see how the numbers change
         self.out = BUILD / design_id
         self.work = self.out / 'work'
         self.cad = self.out / 'cad'

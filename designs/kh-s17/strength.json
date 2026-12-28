@@ -1,0 +1,69 @@
+{
+ "design": "KH-S17",
+ "loads_are": "per side of the brace",
+ "forces_n_at_10nm": {
+  "stop": 1076,
+  "link_a": 924,
+  "link_b": 281
+ },
+ "hardware_mpa_at_10nm": {
+  "rivet": 79,
+  "bolt": 140,
+  "link_bearing": 58,
+  "link_net_section": 94,
+  "ear_bearing": 103,
+  "stop_face": 77
+ },
+ "frames": {
+  "thigh_m": {
+   "stop": {
+    "mpa": 263,
+    "ear_shift_mm": 0.38
+   },
+   "sideways": {
+    "mpa": 115,
+    "ear_shift_mm": 0.33
+   }
+  },
+  "thigh_p": {
+   "stop": {
+    "mpa": 318,
+    "ear_shift_mm": 0.39
+   },
+   "sideways": {
+    "mpa": 115,
+    "ear_shift_mm": 0.33
+   }
+  },
+  "shank_m": {
+   "stop": {
+    "mpa": 381,
+    "ear_shift_mm": 0.16
+   },
+   "sideways": {
+    "mpa": 136,
+    "ear_shift_mm": 0.52
+   }
+  },
+  "shank_p": {
+   "stop": {
+    "mpa": 306,
+    "ear_shift_mm": 0.08
+   },
+   "sideways": {
+    "mpa": 136,
+    "ear_shift_mm": 0.51
+   }
+  }
+ },
+ "yield_moment_nm_by_part": {
+  "frame": 21.8,
+  "rivet": 26.7,
+  "bolt": 32.1,
+  "link": 88.1,
+  "stop_face": 107.4
+ },
+ "yield_moment_nm": 21.8,
+ "weakest": "frame",
+ "yield_side_force_n": 610
+}

@@ -1,0 +1,500 @@
+{
+ "design": "KH-S17",
+ "hinge": {
+  "flexion_deg": [
+   0,
+   135
+  ],
+  "link_sine_min": 0.9,
+  "stop_face_mm": 7.0,
+  "stop_arm_mm": 9.6,
+  "hinge_mm": [
+   43.3,
+   48.4
+  ],
+  "hinge_across_leg_mm": 43.3,
+  "hinge_cm2": 15.9,
+  "width_in_motion_mm": [
+   45,
+   49
+  ]
+ },
+ "thigh": {
+  "carbon_g": 112,
+  "carbon_cm3": 72.0,
+  "frame_g": 45.9,
+  "frame_mm3": 10372.4,
+  "bending": {
+   "length_mm": 259.5,
+   "bend_radius_mm": 48.0,
+   "bend_radius_over_thickness": 24.0,
+   "in_plane_radius_mm": 15.5,
+   "twist_deg_per_mm": 0.72,
+   "edge_stretch_pct": 1.3
+  },
+  "edges": [
+   {
+    "arcs": 13,
+    "inflections": 6,
+    "min_radius_mm": 13.2,
+    "length_mm": 750
+   },
+   {
+    "arcs": 4,
+    "inflections": 2,
+    "min_radius_mm": 22.9,
+    "length_mm": 372
+   }
+  ],
+  "lining": {
+   "area_cm2": 309.1,
+   "sheet_mm": [
+    278,
+    157
+   ],
+   "stretch_pct": {
+    "half": 0.5,
+    "p95": 1.6,
+    "max": 4.1
+   },
+   "second_layer_share": 0.005
+  },
+  "skin_to_outside_mm": [
+   7.1,
+   7.5,
+   9.5
+  ],
+  "skin_to_titanium_mm": [
+   5.2,
+   5.9,
+   6.7
+  ],
+  "skin_to_titanium_max_mm": 7.9
+ },
+ "shank": {
+  "carbon_g": 85,
+  "carbon_cm3": 55.1,
+  "frame_g": 43.2,
+  "frame_mm3": 9749.8,
+  "bending": {
+   "length_mm": 233.9,
+   "bend_radius_mm": 17.4,
+   "bend_radius_over_thickness": 8.7,
+   "in_plane_radius_mm": 41.6,
+   "twist_deg_per_mm": 0.91,
+   "edge_stretch_pct": 1.5
+  },
+  "edges": [
+   {
+    "arcs": 13,
+    "inflections": 6,
+    "min_radius_mm": 10.5,
+    "length_mm": 708
+   },
+   {
+    "arcs": 4,
+    "inflections": 2,
+    "min_radius_mm": 9.8,
+    "length_mm": 250
+   }
+  ],
+  "lining": {
+   "area_cm2": 224.8,
+   "sheet_mm": [
+    222,
+    148
+   ],
+   "stretch_pct": {
+    "half": 0.8,
+    "p95": 2.0,
+    "max": 6.5
+   },
+   "second_layer_share": 0.07
+  },
+  "skin_to_outside_mm": [
+   7.0,
+   7.6,
+   12.1
+  ],
+  "skin_to_titanium_mm": [
+   5.7,
+   6.4,
+   13.4
+  ],
+  "skin_to_titanium_max_mm": 20.4
+ },
+ "pads": {
+  "m": {
+   "thickness_mm": 11.0,
+   "room_mm": 5.1,
+   "room_min_mm": 0.7,
+   "press_mm": [
+    3.3,
+    5.6,
+    7.0
+   ],
+   "area_cm2": 18.1
+  },
+  "p": {
+   "thickness_mm": 11.0,
+   "room_mm": 5.3,
+   "room_min_mm": 0.8,
+   "press_mm": [
+    4.4,
+    5.8,
+    7.7
+   ],
+   "area_cm2": 18.1
+  }
+ },
+ "titanium_g": 103,
+ "steel_g": 81,
+ "covers_g": 17,
+ "carbon_g": 197,
+ "across_hinges_mm": 158.8,
+ "half_width_mm": {
+  "m": 82.0,
+  "p": 76.8
+ },
+ "hinge_thickness_mm": 16.5,
+ "leg_flexion_at_extension_deg": 6.0,
+ "mould": {
+  "thigh": {
+   "parts": {
+    "wedge": {
+     "size_mm": [
+      84,
+      153,
+      52
+     ],
+     "cm3": 199
+    },
+    "side_inner": {
+     "size_mm": [
+      120,
+      214,
+      73
+     ],
+     "cm3": 174
+    },
+    "side_outer": {
+     "size_mm": [
+      165,
+      213,
+      61
+     ],
+     "cm3": 248
+    }
+   },
+   "release": {
+    "wedge": {
+     "inward_mm": 0,
+     "gap_mm": 1.69
+    },
+    "side_inner": {
+     "inward_mm": 4,
+     "gap_mm": 0.26
+    },
+    "side_outer": {
+     "inward_mm": 16,
+     "gap_mm": 0.3
+    }
+   }
+  },
+  "shank": {
+   "parts": {
+    "wedge": {
+     "size_mm": [
+      79,
+      131,
+      51
+     ],
+     "cm3": 160
+    },
+    "side_inner": {
+     "size_mm": [
+      90,
+      187,
+      60
+     ],
+     "cm3": 106
+    },
+    "side_outer": {
+     "size_mm": [
+      133,
+      189,
+      39
+     ],
+     "cm3": 172
+    }
+   },
+   "release": {
+    "wedge": {
+     "inward_mm": 0,
+     "gap_mm": 1.49
+    },
+    "side_inner": {
+     "inward_mm": 4,
+     "gap_mm": 0.55
+    },
+    "side_outer": {
+     "inward_mm": 16,
+     "gap_mm": 0.39
+    }
+   }
+  }
+ },
+ "blanks": {
+  "thigh": {
+   "size_mm": [
+    244.5,
+    99.4
+   ],
+   "mass_g": 46.0,
+   "volume_to_bent": 0.9996
+  },
+  "shank": {
+   "size_mm": [
+    246.9,
+    86.7
+   ],
+   "mass_g": 43.3,
+   "volume_to_bent": 1.0004
+  },
+  "sheet_mm": [
+   262,
+   162
+  ],
+  "sheet_kg_per_set": {
+   "1": 0.369,
+   "2": 0.315,
+   "10": 0.271,
+   "50": 0.263
+  }
+ },
+ "clearance_mm": {
+  "hinge body - links": [
+   0.3,
+   135.0
+  ],
+  "metal - skin beside the knee (m)": [
+   0.5,
+   0.0
+  ],
+  "metal - skin beside the knee (p)": [
+   0.5,
+   0.0
+  ],
+  "shank band - links": [
+   17.1,
+   70.0
+  ],
+  "shank band - thigh band": [
+   33.7,
+   135.0
+  ],
+  "shank band - thigh ear": [
+   18.8,
+   0.0
+  ],
+  "shank band - thigh hinge body": [
+   10.0,
+   50.0
+  ],
+  "shank band - thigh lining": [
+   39.7,
+   135.0
+  ],
+  "shank carbon - links": [
+   28.8,
+   10.0
+  ],
+  "shank carbon - thigh carbon": [
+   1.9,
+   135.0
+  ],
+  "shank carbon - thigh ear": [
+   32.0,
+   0.0
+  ],
+  "shank carbon - thigh hinge body": [
+   19.4,
+   45.0
+  ],
+  "shank carbon - thigh lining": [
+   1.1,
+   135.0
+  ],
+  "shank ear - thigh band": [
+   16.9,
+   135.0
+  ],
+  "shank ear - thigh carbon": [
+   35.0,
+   135.0
+  ],
+  "shank ear - thigh hinge body": [
+   3.8,
+   0.0
+  ],
+  "shank ear - thigh lining": [
+   31.4,
+   135.0
+  ],
+  "shank lining - links": [
+   21.8,
+   65.0
+  ],
+  "shank lining - thigh band": [
+   39.3,
+   135.0
+  ],
+  "shank lining - thigh carbon": [
+   3.0,
+   135.0
+  ],
+  "shank lining - thigh ear": [
+   26.3,
+   0.0
+  ],
+  "shank lining - thigh hinge body": [
+   11.8,
+   50.0
+  ],
+  "shank lining - thigh lining": [
+   0.9,
+   135.0
+  ],
+  "thigh band - links": [
+   3.9,
+   90.0
+  ],
+  "thigh carbon - links": [
+   21.0,
+   110.0
+  ],
+  "thigh lining - links": [
+   17.8,
+   90.0
+  ]
+ },
+ "fasteners_checked": 24,
+ "print_mm": {
+  "mockup_thigh_frame": [
+   145,
+   43,
+   114
+  ],
+  "mockup_thigh_cuff": [
+   170,
+   128,
+   219
+  ],
+  "lining_thigh_tpu": [
+   172,
+   152,
+   186
+  ],
+  "mockup_shank_frame": [
+   146,
+   34,
+   124
+  ],
+  "mockup_shank_cuff": [
+   152,
+   105,
+   191
+  ],
+  "lining_shank_tpu": [
+   136,
+   115,
+   173
+  ],
+  "pad_inner_7mm_tpu": [
+   49,
+   35,
+   38
+  ],
+  "pad_inner_9mm_tpu": [
+   47,
+   42,
+   38
+  ],
+  "pad_inner_11mm_tpu": [
+   48,
+   43,
+   39
+  ],
+  "pad_inner_13mm_tpu": [
+   47,
+   46,
+   41
+  ],
+  "hinge_cover_inner": [
+   45,
+   44,
+   5
+  ],
+  "mockup_cup_inner": [
+   45,
+   44,
+   2
+  ],
+  "mockup_link_a_inner": [
+   40,
+   13,
+   2
+  ],
+  "mockup_link_b_inner": [
+   40,
+   13,
+   2
+  ],
+  "pad_outer_7mm_tpu": [
+   50,
+   36,
+   38
+  ],
+  "pad_outer_9mm_tpu": [
+   51,
+   37,
+   39
+  ],
+  "pad_outer_11mm_tpu": [
+   51,
+   38,
+   41
+  ],
+  "pad_outer_13mm_tpu": [
+   51,
+   40,
+   42
+  ],
+  "hinge_cover_outer": [
+   45,
+   44,
+   5
+  ],
+  "mockup_cup_outer": [
+   45,
+   44,
+   2
+  ],
+  "mockup_link_a_outer": [
+   40,
+   13,
+   2
+  ],
+  "mockup_link_b_outer": [
+   40,
+   13,
+   2
+  ]
+ },
+ "cuff_gap_mm": {
+  "0": 73.9,
+  "40": 78.6,
+  "90": 58.3,
+  "135": 3.0
+ }
+}
