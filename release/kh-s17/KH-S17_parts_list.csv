@@ -1,0 +1,20 @@
+no,part,pcs,material,how to make it,file
+1,Thigh frame,1,"Ti-6Al-4V 2 mm, one sheet",waterjet; drill through the jig; bend on the mould,KH-S17_blank_thigh
+2,Shank frame,1,"Ti-6Al-4V 2 mm, one sheet","waterjet; drill through the jig, countersink for the rivets; bend on the mould",KH-S17_blank_shank
+3,Link,4,"Ti-6Al-4V 2 mm, one sheet","waterjet; drill as a stack, ream to 8.1 mm",KH-S17_link
+4,Cup,2,"stainless 1.4301, 2 mm",laser with 5 mm holes; tap M6; round the edge,KH-S17_cup
+5,Cover,2,"PETG, solid",print flat side down,print/KH-S17_hinge_cover_*.stl
+6,Bolt M6x16 ISO 7380,4,A2-70,"buy; shorten to 13.2 mm; thread locker, 2.5 N m",
+7,"Rivet: 6 mm rod, 6.2 mm",4,"A2 (1.4301), annealed",saw off; upset into both countersinks,
+8,Steel washer 6x12x1 DIN 988,4,A2,buy; countersink 0.8 x 45 deg,
+9,"Tube 8x1, 2.55 mm",4,A2,"saw off, square ends; around the rivets",
+10,"Tube 8x1, 5.35 mm",4,A2,"saw off, square ends; ear to bolt head",
+11,"Tube 8x1, 3.85 mm",4,A2,"saw off, square ends; ear to cup",
+12,Washer 13/8.1 x 0.25,8,UHMW-PE or PTFE film,punch; between ear and link,
+13,Washer 12/8.1 x 0.25,4,UHMW-PE or PTFE film,punch; under the steel washer,
+14,Spacer 12/8.1 x 1.50,4,POM or PA,print or punch; between link and cover,
+15,"Pad, 7 / 9 / 11 / 13 mm",8,"TPU 85A, 15-20 % infill, or foam",print; left and right are mirrored,print/KH-S17_pad_*.stl
+16,Hook-and-loop tape,2,"1.5 mm, self-adhesive",cut to the pad pocket,
+17,Thigh and shank cuff,2,"carbon 420 g/m2, epoxy","on the mould: 2 plies under the titanium, 3 over it; vacuum",KH-S17_carbon_*.step
+18,Lining,2,"EVA or PE foam 5 mm, 25-35 Shore A","cut by the pattern, glue in",KH-S17_lining_A4.pdf
+19,Drill jig,1,steel 5 mm,cut together with the titanium; ream to 6 mm,KH-S17_drill_jig.dxf
