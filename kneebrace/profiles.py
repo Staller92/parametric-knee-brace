@@ -102,7 +102,8 @@ def as_circle(ring, tolerance=.02):
     points = np.asarray(ring.coords)[:, :2]
     polygon = Polygon(ring)
     centre = np.array(polygon.centroid.coords[0])
-    if np.ptp(np.hypot(*(points - centre).T)) > tolerance:
+    probes = np.vstack([points, (points[1:] + points[:-1]) / 2])          # corners of a square lie on a circle too
+    if np.ptp(np.hypot(*(probes - centre).T)) > tolerance:
         return None
     return centre, 2 * math.sqrt(polygon.area / math.pi)
 
