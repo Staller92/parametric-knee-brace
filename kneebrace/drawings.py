@@ -1,5 +1,6 @@
 """Drawings of the production package, made with matplotlib."""
 import math
+import re
 
 import matplotlib
 import numpy as np
@@ -139,6 +140,11 @@ def slice_mesh(mesh, origin, direction):
     return unary_union(solid) if solid else None
 
 
+def kind_of_part(name):
+    """'Washer S2, at the ear' -> 'Washer at the ear': the same part at two pivots gets one label."""
+    return re.sub(r',? [ST][12]\b,?', '', name)
+
+
 def hinge_section(design, assembly, path, side='p'):
     """Two sections of the outer hinge at full extension: through the rivets and through the bolts."""
     angle, linkage = design.extension_deg, assembly.linkage
@@ -154,34 +160,38 @@ def hinge_section(design, assembly, path, side='p'):
     t1, t2 = linkage.T1 + KNEE_CENTRE, linkage.T2 + KNEE_CENTRE
     rows = [(s2, s1, ('S2', 'S1'), 'Shank ear: the links turn on tubes held by rivets', 9),
             (t2, t1, ('T2', 'T1'), 'Thigh ear: M6 bolts hold the cup and the cover, the pad sits on the cup', 17)]
-    figure, axes = plt.subplots(2, 1, figsize=(15, 11), height_ratios=[22, 30])
+    above, width = 13.5, 96.
+    figure, axes = plt.subplots(2, 1, figsize=(13, 8.8), height_ratios=[above + row[-1] for row in rows])
     for ax, (a, b, names, title, below) in zip(axes, rows):
         length = math.dist(a, b)
+        left = -23 if length < 20 else -20
         direction = (b - a) / length
         seen = {}
         for part, mesh in parts:
             polygon = slice_mesh(mesh, a, direction)
             if polygon is None:
                 continue
-            polygon = polygon.intersection(box(-22, plane - 24, length + 26, plane + 13.5))
+            polygon = polygon.intersection(box(-22, plane - below, length + 26, plane + above))
             if polygon.is_empty:
                 continue
             fill(ax, polygon, fc=FILL[part.kind], ec=INK, lw=.7, zorder=3 if part.kind == 'fastener' else 2)
             largest = max(getattr(polygon, 'geoms', [polygon]), key=lambda g: g.area)
-            seen[part.name] = largest.representative_point()
+            point, name = largest.representative_point(), kind_of_part(part.name)
+            if name not in seen or point.x > seen[name].x:
+                seen[name] = point
         labels = sorted(seen.items(), key=lambda item: item[1].y)
-        for (name, point), y in zip(labels, np.linspace(plane + 2 - below, plane + 12, len(labels))):
-            ax.annotate(name, (point.x, point.y), (length + 30, y), fontsize=9, va='center', zorder=9,
-                        arrowprops=dict(arrowstyle='-', lw=.5, color='#666'))
+        for (name, point), y in zip(labels, np.linspace(plane + 1.2 - below, plane + above - 1.5, len(labels))):
+            ax.plot([point.x, length + 27, length + 32], [point.y, y, y], color='#555', lw=.7, zorder=9)
+            ax.plot(point.x, point.y, 'o', ms=3, color=INK, zorder=10)
+            ax.text(length + 33, y, name, fontsize=11, va='center')
         for x, name in ((0, names[0]), (length, names[1])):
             ax.plot([x, x], [plane - 5, plane + 11], '-.', color=BEND, lw=.7, zorder=8)
-            ax.text(x, plane + 11.3, f'pivot {name}', ha='center', fontsize=9, color=BEND)
-        ax.set_title(f'{title}. The leg is below, outside is up', fontsize=10)
-        ax.set_xlim(-24, length + 66)
-        ax.set_ylim(plane - below, plane + 14)
+            ax.text(x, plane + 11.6, name, ha='center', fontsize=11, color=BEND)
+        ax.set_title(f'{title}. The leg is below', fontsize=12, loc='left', color=INK)
+        ax.set_xlim(left, left + width)
+        ax.set_ylim(plane - below, plane + above)
         ax.set_aspect('equal')
-        ax.set_ylabel('z, mm')
-        ax.set_xticks([])
+        ax.axis('off')
     figure.tight_layout()
     figure.savefig(path, dpi=110)
     plt.close(figure)
