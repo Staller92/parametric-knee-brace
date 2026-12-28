@@ -250,7 +250,7 @@ def export_cad(design, hinge, parts):
         save_step(solid, design.cad / f'{design.name}_{name}.step')
     folder = design.cad / 'assembly'
     folder.mkdir(exist_ok=True)
-    for old in folder.glob('*.step'):
+    for old in folder.glob('*.st*'):
         old.unlink()
     bodies = []
     for name in CUFFS:
@@ -259,10 +259,15 @@ def export_cad(design, hinge, parts):
             bodies.append(dict(name=f'{name.capitalize()} {kind}', kind=material, moves_with=name, side=None,
                                file=f'../{design.name}_{kind}_{name}.step'))
     for part in parts:
+        if part.kind in ('titanium', 'carbon') and part.side is None:
+            continue                                          # added above
+        file = f'{part.name} {part.side or ""}'.strip().lower().replace(',', '').replace(' ', '_')
         if part.solid is None:
-            continue
-        file = f'{part.name} {SIDES[part.side]:+d}'.lower().replace(',', '').replace(' ', '_') + '.step'
-        save_step(part.solid, folder / file)
+            file += '.stl'
+            part.mesh.export(folder / file)
+        else:
+            file += '.step'
+            save_step(part.solid, folder / file)
         bodies.append(dict(name=part.name, kind=part.kind, moves_with=part.moves_with, side=part.side, file=file))
     angles = np.arange(0, design.flexion_range_deg + 1, 5)
     poses = {}
