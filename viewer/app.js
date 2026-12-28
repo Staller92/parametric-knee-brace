@@ -4,7 +4,9 @@
 
 const $ = id => document.getElementById(id);
 const view = $('view');
-const design = new URLSearchParams(location.search).get('design') || 'kh-s17';
+// A link can open a certain state: ?design=kh-s17&flexion=90&view=hinge&explode=10&leg=1
+const query = new URLSearchParams(location.search);
+const design = query.get('design') || 'kh-s17';
 const folder = `../build/${design}/viewer/`;
 const RAD = Math.PI / 180;
 const EARS_LAYER = 2;                       // layers are moved apart from the ears
@@ -270,8 +272,12 @@ function start(model, gaps) {
   addEventListener('resize', resize);
 
   resize();
-  look('quarter');
-  bend(30);
+  look(query.get('view') in VIEWS ? query.get('view') : 'quarter');
+  $('leg').checked = query.get('leg') === '1';
+  $('explode').value = Number(query.get('explode')) || 0;
+  bend(query.has('flexion') ? Number(query.get('flexion')) || 0 : 30);
+  show();
+  explode(Number($('explode').value));
 }
 
 async function load(name) {

@@ -38,7 +38,8 @@ def run(design):
     triangles = np.asarray(thigh.triangles, np.float32)
     moving = trimesh.sample.sample_surface(shank, POINTS, seed=2)[0]
     rng, rows = np.random.default_rng(3), []
-    for flexion in range(0, int(design.flexion_range_deg) + 1, STEP_DEG):
+    last = int(design.flexion_range_deg)
+    for flexion in [*range(0, last, STEP_DEG), last]:                    # the end counts most
         at = assembly.place(moving, 'shank', flexion + design.extension_deg)
         limit = max(float(tree.query(at[::40])[0].min()), NEAR_MM) + 1e-6
         distance, index = tree.query(at, distance_upper_bound=limit, workers=4)
@@ -54,6 +55,6 @@ def run(design):
     (folder / 'cuff_gap.json').write_text(json.dumps(dict(step_deg=STEP_DEG, gap_mm=[gap for _, gap in rows])))
     crossing = [flexion for flexion, gap in rows if gap == 0]
     assert not crossing, f'the cuffs touch at {crossing} deg'
-    shown = {str(f): gap for f, gap in rows if f in (0, 40, 90)} | {f'{design.flexion_range_deg:g}': rows[-1][1]}
+    shown = {str(f): gap for f, gap in rows if f in (0, 40, 90)} | {str(last): rows[-1][1]}
     print('gap between the cuffs, mm:', ', '.join(f'{gap} at {f} deg' for f, gap in shown.items()))
     return dict(cuff_gap_mm=shown)
